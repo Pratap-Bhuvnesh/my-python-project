@@ -1,0 +1,5 @@
+Hello world.
+This is a new line.
+1. User enters note
+2. Save note in file
+3. Read all notes
