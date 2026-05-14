@@ -21,9 +21,5 @@ try:
 except ValueError as e:
     print("Error:", e)
 
-try:
-    atm.deposit(-500)
-except ValueError as e:
-    print("Error:", e)
 
 print("Final balance:", atm.balance)
