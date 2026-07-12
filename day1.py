@@ -15,3 +15,5 @@ print(a % b)  # 3.33
 age = int(input("Enter age: "))
 print(age + 5)
 print("Hello ",name, "your age is ", age)
+for x in range(4,5):    
+    print(x)
