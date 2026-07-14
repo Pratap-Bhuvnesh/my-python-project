@@ -21,4 +21,4 @@ print("Replace all values greater than 25 with 0:\n", reshapedmarks)
 #print("Reshaped Marks (10x10):\n", np.where(reshapedmarks > 25, reshapedmarks, 0))
 print("Count greater than 10:\n", len(reshapedmarks[reshapedmarks>10]))#Count how many values are greater than 10.
 print("Flatten a 2D array into a 1D array:\n", reshapedmarks.flatten()) # Flatten the 2D array into a 1D array.
-print("Identity matrix of size 6×6.:\n", np.eye(6)) # Create an identity matrix of size 6×6.
+print("Identity matrix of size 6X6.:\n", np.eye(6)) # Create an identity matrix of size 6×6.
